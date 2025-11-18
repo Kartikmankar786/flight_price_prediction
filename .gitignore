@@ -6,10 +6,6 @@ __pycache__/
 env/
 venv/
 
-# Data files
-*.csv
-*.pkl
-
 # IDEs
 .vscode/
 .idea/
