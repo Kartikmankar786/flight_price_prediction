@@ -3,17 +3,20 @@ import pandas as pd
 import pickle
 
 # --- Load model, scaler, encoders ---
-with open('flight_price_model.pkl', 'rb') as f:
+with open('models/flight_price_model.pkl', 'rb') as f:
     model = pickle.load(f)
 
-with open('scaler.pkl', 'rb') as f:
+with open('models/scaler.pkl', 'rb') as f:
     scaler = pickle.load(f)
 
-with open('encoders.pkl', 'rb') as f:
+with open('models/encoders.pkl', 'rb') as f:
     encoders = pickle.load(f)
 
+df = pd.read_csv('data/Clean_Dataset.csv')
+
+
 # --- Load dataset ---
-df = pd.read_csv('Clean_Dataset.csv')
+
 df.drop(columns=['Unnamed: 0'], inplace=True)
 
 # --- Convert duration to minutes ---
