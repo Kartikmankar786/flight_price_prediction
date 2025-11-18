@@ -1,33 +1,22 @@
-# Byte-compiled / optimized / DLL files
+# Python cache files
 __pycache__/
-*.py[cod]
-*$py.class
+*.pyc
 
-# Environment files
-.env
-.venv/
+# Virtual environments
 env/
 venv/
 
-# VS Code settings
-.vscode/
+# Data files
+*.csv
+*.pkl
 
-# PyCharm settings
+# IDEs
+.vscode/
 .idea/
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Logs
-*.log
-
-# Data files (optional, if you don't want to push large CSVs)
-*.csv
-
-# Model files (optional, if you don't want to push large pickles)
-*.pkl
-*.joblib
-
-# Mac/Linux system files
+# OS
 .DS_Store
 Thumbs.db
+
+# Streamlit folder
+.streamlit/
